@@ -8,6 +8,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.2.2</title>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h3>What's New in 1.2.2</h3>
+                <ul>
+                    <li>New Data Rate Calculator tab — work out Blackmagic RAW data rates and record times for URSA Cine 12K and URSA Cine 17K by resolution, ratio, frame rate, codec and storage size, using the same formula as Blackmagic Design's own calculator</li>
+                    <li>Blackmagic Microphone support — the new Blackmagic Microphone software now has its own card, with update checks, downloads, and launch buttons for Blackmagic Microphone Setup and Ambisonic Recorder</li>
+                    <li>New installer window — opening the disk image now shows where to drag BMD Installer to install it in Applications</li>
+                </ul>
+            ]]></description>
+            <!-- Sign with: sign_update <path-to.dmg> <private-key-file> -->
+            <enclosure
+                url="https://github.com/erwintan151/bmd-installer-releases/releases/download/v1.2.2/BMD-Installer.dmg"
+                length="24627787"
+                type="application/octet-stream"
+                sparkle:edSignature="4C7ds3H5082BWErLPhsPUQnp/8guiEtOg5XDr+AlzSX0WIGWZlDD3EzjkInCZ35zP8LttuIy9E4bLxt4n6cGCw=="
+            />
+        </item>
+
+        <item>
             <title>Version 1.2.1</title>
             <pubDate>Thu, 24 Sep 2026 12:00:00 +0000</pubDate>
             <sparkle:version>9</sparkle:version>
